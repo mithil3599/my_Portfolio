@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio | Power BI & Analytics Engineer</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Interactive Data Canvas Background -->
+    <canvas id="neural-canvas"></canvas>
+
+    <!-- Header & Navigation -->
+    <header>
+        <div class="logo"><span class="highlight">Data</span>.bi</div>
+        <nav>
+            <a href="#about">About</a>
+            <a href="#experience">Experience</a>
+            <a href="#sectors">Sectors & Dashboards</a>
+            <a href="#skills">Tech Stack</a>
+        </nav>
+        <div class="header-actions">
+            <button id="theme-toggle" aria-label="Toggle Dark/Light Mode">
+                <i class="fas fa-moon"></i>
+            </button>
+            <a href="Mithil_N_Resume_12-8-2026.docx" download class="btn-resume">Resume <i class="fas fa-download"></i></a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <div class="status-badge">
+                <span class="pulse-dot"></span> Available for Data Architecture & BI Roles
+            </div>
+            <h1>Transforming Complex Data into <span class="highlight">Immersive Intelligence</span></h1>
+            <p>Power BI Developer & Analytics Engineer specializing in enterprise-grade SAP integration, custom Power BI Embedded architectures, dynamic RLS security models, and high-performance dashboard UI/UX.</p>
+            <div class="hero-buttons">
+                <a href="#sectors" class="btn primary">Explore Sectors</a>
+                <a href="https://www.linkedin.com" target="_blank" class="btn secondary"><i class="fab fa-linkedin"></i> Connect on LinkedIn</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="container">
+        <h2>Professional Architecture</h2>
+        <div class="about-grid">
+            <div class="about-card">
+                <div class="card-icon"><i class="fas fa-chart-line"></i></div>
+                <h3>End-to-End BI Engineering</h3>
+                <p>Translating raw multi-source pipelines (SAP CDS Views, MongoDB, SQL) into lightning-fast, highly optimized executive dashboards.</p>
+            </div>
+            <div class="about-card">
+                <div class="card-icon"><i class="fas fa-shield-alt"></i></div>
+                <h3>Advanced Security & RLS</h3>
+                <p>Deploying bulletproof hierarchical access control utilizing DAX functions like <code>PATH</code>, <code>PATHCONTAINS</code>, and <code>USERPRINCIPALNAME</code>.</p>
+            </div>
+            <div class="about-card">
+                <div class="card-icon"><i class="fas fa-brain"></i></div>
+                <h3>AI & App Embedding</h3>
+                <p>Integrating Power BI Embedded frameworks with custom web apps and LLM chat interfaces for real-time natural language data summaries.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="container">
+        <h2>Professional Experience</h2>
+        <div class="timeline">
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <h3>Data Analyst / Power BI Developer</h3>
+                    <span class="company">Airdit Software Services Pvt Ltd | Jan 2025 – Present</span>
+                    <ul>
+                        <li><strong>Enterprise Oil & Gas Analytics Suite:</strong> Engineered 10 core enterprise dashboards covering procurement, inventory, revenue billing, quality assurance, vendor portals, and IT telemetry.</li>
+                        <li><strong>Aviation Safety Systems:</strong> Engineered critical monitoring platforms for global airlines (Hong Kong, Flynas, IndiGo) tracking in-flight incidents, medical triage, and crew safety protocols.</li>
+                        <li><strong>Custom UI/UX Innovations:</strong> Pioneered responsive theme switching (Dark/Light modes) directly inside Power BI and developed multi-industry reusable reporting templates.</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <h3>Data Analyst Intern</h3>
+                    <span class="company">Mentorness | Jun 2024 – Jul 2024</span>
+                    <p>Designed targeted SQL solutions and interactive reporting layers to extract actionable customer behavior and booking pattern insights.</p>
+                </div>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <h3>Data Science Intern</h3>
+                    <span class="company">Flip Robo Technologies | Apr 2023 – Oct 2023</span>
+                    <p>Developed high-accuracy machine learning classification models (80% accuracy) using Python for customer retention strategy.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sectors & Solutions Section -->
+    <section id="sectors" class="container">
+        <h2>Industry Sectors & Dashboard Architecture</h2>
+        <p class="section-subtitle">Categorized enterprise reporting suites built for complex multi-source SAP and cloud data streams.</p>
+
+        <!-- SECTOR 1: OIL & GAS -->
+        <div class="sector-block">
+            <h3 class="sector-title"><i class="fas fa-industry"></i> Oil & Gas Enterprise Suite (10 Core Solutions)</h3>
+            <div class="project-grid">
+                <div class="project-card">
+                    <div class="project-header"><div class="card-icon"><i class="fas fa-shopping-cart"></i></div></div>
+                    <h4>1. Purchase Dashboard</h4>
+                    <p>Tracks material and service purchase orders, vendor fulfillment rates, and CAPEX execution directly from SAP tables.</p>
+                    <div class="tech-stack"><span>SAP CDS</span><span>PO Tracking</span></div>
+                </div>
+                <div class="project-card">
+                    <div class="project-header"><div class="card-icon"><i class="fas fa-warehouse"></i></div></div>
+                    <h4>2. Inventory Management</h4>
+                    <p>Monitors stock levels, warehouse valuations, stock turnover ratios, and material aging across multiple plants.</p>
+                    <div class="tech-stack"><span>SAP MM</span><span>Material Aging</span></div>
+                </div>
+                <div class="project-card">
+                    <div class="project-header"><div class="card-icon"><i class="fas fa-headset"></i></div></div>
+                    <h4>3. CRM & Feedback Mgt</h4>
+                    <p>Analyzes customer satisfaction ratings, grievance resolution lifecycles, and service ticket trends.</p>
+                    <div class="tech-stack"><span>CSAT</span><span>Ticket Lifecycle</span></div>
+                </div>
+                <div class="project-card">
+                    <div class="project-header"><div class="card-icon"><i class="fas fa-exclamation-triangle"></i></div></div>
+                    <h4>4. Incident Management</h4>
+                    <p>Safety and operational incident tracking dashboard measuring root causes and hazard mitigations.</p>
+                    <div class="tech-stack"><span>HSE KPIs</span><span>Risk Mitigation</span></div>
+                </div>
+                <div class="project-card">
+                    <div class="project-header"><div class="card-icon"><i class="fas fa-clipboard-check"></i></div></div>
+                    <h4>5. Quality Assurance (QAM)</h4>
+                    <p>Evaluates inspection lots, material quality test outcomes, compliance thresholds, and defect rejection logs.</p>
+                    <div class="tech-stack"><span>SAP QM</span><span>Defect Tracking</span></div>
+                </div>
+                <div class="project-card">
+                    <div class="project-header"><div class="card-icon"><i class="fas fa-tools"></i></div></div>
+                    <h4>6. Technical Inspection & Plant Maint. (TIPM)</h4>
+                    <p>Tracks equipment health, OEE metrics, MTBF/MTTR ratios, and scheduled maintenance cycles.</p>
+                    <div class="tech-stack"><span>OEE</span><span>MTBF / MTTR</span></div>
+                </div>
+                <div class="project-card">
+                    <div class="project-header"><div class="card-icon"><i class="fas fa-file-invoice-dollar"></i></div></div>
+                    <h4>7. Billing & Revenue (RRM)</h4>
+                    <p>Provides deep financial transparency into enterprise billing cycles, outstanding receivables, and DSO.</p>
+                    <div class="tech-stack"><span>Revenue</span><span>DSO Tracking</span></div>
+                </div>
+                <div class="project-card">
+                    <div class="project-header"><div class="card-icon"><i class="fas fa-database"></i></div></div>
+                    <h4>8. Master Data Governance (MDG)</h4>
+                    <p>Monitors data quality, master record creation workflows, and approval bottlenecks across material/vendor masters.</p>
+                    <div class="tech-stack"><span>Data Quality</span><span>Governance</span></div>
+                </div>
+                <div class="project-card">
+                    <div class="project-header"><div class="card-icon"><i class="fas fa-laptop-code"></i></div></div>
+                    <h4>9. IT Analytics</h4>
+                    <p>Monitors application performance, user adoption rates, crash logs, and session behaviors.</p>
+                    <div class="tech-stack"><span>Telemetry</span><span>Crash Analysis</span></div>
+                </div>
+                <div class="project-card">
+                    <div class="project-header"><div class="card-icon"><i class="fas fa-truck-loading"></i></div></div>
+                    <h4>10. Supplier Portal - VIM</h4>
+                    <p>Streamlines vendor invoice processing pipelines, tracks blockages, and payment clearance statuses.</p>
+                    <div class="tech-stack"><span>OpenText VIM</span><span>Invoice Processing</span></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- SECTOR 2: AVIATION & TRANSPORT -->
+        <div class="sector-block" style="margin-top: 60px;">
+            <h3 class="sector-title"><i class="fas fa-plane"></i> Aviation & Airline Safety Systems</h3>
+            <div class="project-grid">
+                <div class="project-card">
+                    <div class="project-header"><div class="card-icon"><i class="fas fa-plane-departure"></i></div></div>
+                    <h4>Flight Emergency & Medical Triage</h4>
+                    <p>Comprehensive monitoring system for global carriers (Hong Kong, Flynas, IndiGo) tracking in-flight health emergencies and diversions.</p>
+                    <div class="tech-stack"><span>Power BI</span><span>Dynamic RLS</span><span>Time Intelligence</span></div>
+                </div>
+                <div class="project-card">
+                    <div class="project-header"><div class="card-icon"><i class="fas fa-shield-alt"></i></div></div>
+                    <h4>Crew Safety & Incident Protocols</h4>
+                    <p>Real-time analytics portal tracking safety compliance, crew hazard reports, and regulatory audit checklists.</p>
+                    <div class="tech-stack"><span>Safety Audits</span><span>Compliance KPIs</span></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="container">
+        <h2>Technical Arsenal</h2>
+        <div class="skills-container">
+            <div class="skill-group">
+                <h3>BI & Visualization</h3>
+                <div class="pill-container">
+                    <span class="skill-pill">Power BI Desktop/Service</span>
+                    <span class="skill-pill">Power BI Embedded</span>
+                    <span class="skill-pill">Advanced DAX Logic</span>
+                    <span class="skill-pill">Power Query (M-Code)</span>
+                    <span class="skill-pill">Custom UI/UX Design</span>
+                </div>
+            </div>
+            <div class="skill-group">
+                <h3>Databases & Integration</h3>
+                <div class="pill-container">
+                    <span class="skill-pill">SQL Queries & Joins</span>
+                    <span class="skill-pill">SAP CDS Views & OData</span>
+                    <span class="skill-pill">MongoDB</span>
+                    <span class="skill-pill">REST APIs</span>
+                    <span class="skill-pill">ETL Pipelines</span>
+                </div>
+            </div>
+            <div class="skill-group">
+                <h3>Automation & Scripting</h3>
+                <div class="pill-container">
+                    <span class="skill-pill">Python (Pandas, NumPy)</span>
+                    <span class="skill-pill">Power Automate</span>
+                    <span class="skill-pill">Data Gateways</span>
+                    <span class="skill-pill">Row-Level Security (RLS)</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2026 Analytics Engineering. Designed for High-Performance Insight.</p>
+            <div class="social-links">
+                <a href="https://www.linkedin.com" target="_blank"><i class="fab fa-linkedin"></i></a>
+                <a href="https://github.com" target="_blank"><i class="fab fa-github"></i></a>
+                <a href="mailto:contact@example.com"><i class="fas fa-envelope"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Interactive Neural/Particle Canvas & Theme Script -->
+    <script>
+        const toggleBtn = document.getElementById('theme-toggle');
+        const icon = toggleBtn.querySelector('i');
+        
+        toggleBtn.addEventListener('click', () => {
+            document.body.classList.toggle('light-mode');
+            const isLight = document.body.classList.contains('light-mode');
+            
+            // Switch dynamically between Moon (for dark mode view) and Sun (for light mode view)
+            icon.className = isLight ? 'fas fa-sun' : 'fas fa-moon';
+        });
+
+        const canvas = document.getElementById('neural-canvas');
+        const ctx = canvas.getContext('2d');
+
+        let particlesArray = [];
+        let numParticles = 55;
+
+        function resizeCanvas() {
+            canvas.width = window.innerWidth;
+            canvas.height = window.innerHeight;
+        }
+        window.addEventListener('resize', resizeCanvas);
+        resizeCanvas();
+
+        class Particle {
+            constructor() {
+                this.x = Math.random() * canvas.width;
+                this.y = Math.random() * canvas.height;
+                this.vx = (Math.random() - 0.5) * 0.4;
+                this.vy = (Math.random() - 0.5) * 0.4;
+                this.radius = Math.random() * 1.5 + 0.8;
+            }
+            update() {
+                this.x += this.vx;
+                this.y += this.vy;
+
+                if (this.x < 0 || this.x > canvas.width) this.vx = -this.vx;
+                if (this.y < 0 || this.y > canvas.height) this.vy = -this.vy;
+            }
+            draw() {
+                ctx.beginPath();
+                ctx.arc(this.x, this.y, this.radius, 0, Math.PI * 2);
+                const isLight = document.body.classList.contains('light-mode');
+                ctx.fillStyle = isLight ? 'rgba(37, 99, 235, 0.35)' : 'rgba(96, 165, 250, 0.45)';
+                ctx.fill();
+            }
+        }
+
+        function initParticles() {
+            particlesArray = [];
+            for (let i = 0; i < numParticles; i++) {
+                particlesArray.push(new Particle());
+            }
+        }
+        initParticles();
+
+        function animateParticles() {
+            ctx.clearRect(0, 0, canvas.width, canvas.height);
+            
+            const isLight = document.body.classList.contains('light-mode');
+            
+            for (let i = 0; i < particlesArray.length; i++) {
+                particlesArray[i].update();
+                particlesArray[i].draw();
+
+                for (let j = i + 1; j < particlesArray.length; j++) {
+                    const dx = particlesArray[i].x - particlesArray[j].x;
+                    const dy = particlesArray[i].y - particlesArray[j].y;
+                    const distance = Math.sqrt(dx * dx + dy * dy);
+
+                    if (distance < 130) {
+                        ctx.beginPath();
+                        ctx.moveTo(particlesArray[i].x, particlesArray[i].y);
+                        ctx.lineTo(particlesArray[j].x, particlesArray[j].y);
+                        const alpha = (1 - (distance / 130)) * (isLight ? 0.12 : 0.18);
+                        ctx.strokeStyle = isLight ? `rgba(37, 99, 235, ${alpha})` : `rgba(96, 165, 250, ${alpha})`;
+                        ctx.lineWidth = 0.8;
+                        ctx.stroke();
+                    }
+                }
+            }
+            requestAnimationFrame(animateParticles);
+        }
+        animateParticles();
+    </script>
+</body>
+</html>
