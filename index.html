@@ -72,7 +72,7 @@
     <!-- Featured Engineering Case Studies Section -->
     <section id="featured-projects" class="container">
         <h2>Featured Engineering Case Studies</h2>
-        <p class="section-subtitle">Click any project card to open the complete architectural breakdown, problem-solution workflow, and technical implementation details.</p>
+        <p class="section-subtitle">Click any project card to open the complete architectural breakdown, walkthrough video, and technical implementation details.</p>
 
         <div class="featured-grid">
             <!-- Featured Project 1: AI Chatbot Integration -->
@@ -95,7 +95,7 @@
                         <span>Chart.js</span>
                     </div>
                     <div class="card-cta">
-                        <span>Open Complete Case Study</span>
+                        <span>Open Complete Case Study & Demo</span>
                         <i class="fas fa-arrow-right"></i>
                     </div>
                 </div>
@@ -432,12 +432,19 @@
             icon.className = isLight ? 'fas fa-sun' : 'fas fa-moon';
         });
 
-        // 2. Complete Project Details Repository (Edit or expand any project here!)
+        // 2. Complete Project Details Repository
         const PROJECT_DETAILS = {
             "semantic-ai-assistant": {
                 category: "AI + Business Intelligence Architecture",
                 title: "Power BI Semantic Analytics Assistant",
                 subtitle: "Enterprise conversational analytics connecting Microsoft Power BI Semantic Models with Google Gemini 2.5 Flash via FastAPI.",
+                video: {
+                    youtubeId: "gihgdSxqoxI",
+                    watchUrl: "https://youtu.be/gihgdSxqoxI",
+                    // Optional local thumbnail path (e.g., "assets/ai-assistant-thumb.jpg"); falls back to YouTube thumbnail automatically
+                    customThumbnail: "",
+                    caption: "Walkthrough of live semantic schema grounding, read-only DAX execution, SSE streaming, and Chart.js visuals."
+                },
                 overview: "An enterprise conversational analytics solution that embeds an AI assistant alongside a live Power BI report. Business stakeholders can ask natural-language questions and receive verified, DAX-backed KPIs, comparison tables, interactive Chart.js visualizations, and operational recommendations in real time—without hallucinations or stale exports.",
                 metrics: [
                     { label: "Query Accuracy", value: "100% DAX-Grounded" },
@@ -546,7 +553,6 @@
             }
         };
 
-        // Helper for industry sector cards so every card opens a clean detail view
         const SECTOR_FALLBACKS = {
             "purchase-dashboard": {
                 category: "Oil & Gas Enterprise Suite",
@@ -687,17 +693,64 @@
             }
         };
 
-        // 3. Modal Logic
+        // 3. Modal Logic + Click-to-Play YouTube Thumbnail Wrapper
         const modal = document.getElementById('project-modal');
         const modalBody = document.getElementById('modal-body');
         const modalCategory = document.getElementById('modal-category');
         const modalClose = document.getElementById('modal-close');
+
+        function attachVideoClickHandlers() {
+            document.querySelectorAll('.video-preview-box').forEach(box => {
+                box.addEventListener('click', () => {
+                    const videoId = box.dataset.youtubeId;
+                    const title = box.dataset.videoTitle || 'Project Demo Video';
+                    box.innerHTML = `
+                        <iframe
+                            src="https://www.youtube.com/embed/${videoId}?autoplay=1&rel=0"
+                            title="${title}"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                            allowfullscreen>
+                        </iframe>
+                    `;
+                });
+            });
+        }
 
         function openProjectModal(projectId) {
             const data = PROJECT_DETAILS[projectId] || SECTOR_FALLBACKS[projectId];
             if (!data) return;
 
             modalCategory.textContent = data.category;
+
+            let videoHTML = '';
+            if (data.video && data.video.youtubeId) {
+                const thumbSrc = data.video.customThumbnail
+                    ? data.video.customThumbnail
+                    : `https://img.youtube.com/vi/${data.video.youtubeId}/hqdefault.jpg`;
+                const fallbackSrc = `https://img.youtube.com/vi/${data.video.youtubeId}/hqdefault.jpg`;
+
+                videoHTML = `
+                    <div class="modal-section">
+                        <h4><i class="fab fa-youtube"></i> Demo Walkthrough</h4>
+                        <div class="video-preview-box" data-youtube-id="${data.video.youtubeId}" data-video-title="${data.title}">
+                            <img
+                                src="${thumbSrc}"
+                                alt="${data.title} video thumbnail"
+                                onerror="this.onerror=null;this.src='${fallbackSrc}';">
+                            <button type="button" class="video-play-overlay" aria-label="Play ${data.title} video">
+                                <span class="play-circle"><i class="fas fa-play"></i></span>
+                                <span class="play-label">Click to Play Demo</span>
+                            </button>
+                        </div>
+                        <div class="video-meta-bar">
+                            <span>${data.video.caption || ''}</span>
+                            <a href="${data.video.watchUrl}" target="_blank" rel="noopener noreferrer" class="watch-yt-link">
+                                Watch on YouTube <i class="fas fa-external-link-alt"></i>
+                            </a>
+                        </div>
+                    </div>
+                `;
+            }
 
             let metricsHTML = '';
             if (data.metrics && data.metrics.length) {
@@ -780,6 +833,7 @@
                 <h2 id="modal-title" class="modal-title">${data.title}</h2>
                 <p class="modal-subtitle">${data.subtitle}</p>
                 ${metricsHTML}
+                ${videoHTML}
                 <div class="modal-section">
                     <h4><i class="fas fa-file-alt"></i> Executive Overview</h4>
                     <p class="modal-overview-text">${data.overview}</p>
@@ -797,6 +851,7 @@
                 </div>
             `;
 
+            attachVideoClickHandlers();
             modal.classList.add('active');
             modal.setAttribute('aria-hidden', 'false');
             document.body.style.overflow = 'hidden';
@@ -807,6 +862,7 @@
             modal.classList.remove('active');
             modal.setAttribute('aria-hidden', 'true');
             document.body.style.overflow = '';
+            modalBody.innerHTML = ''; // Stops video playback immediately on close
         }
 
         document.querySelectorAll('[data-project-id]').forEach(card => {
