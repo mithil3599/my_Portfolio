@@ -3,87 +3,124 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mithil Nagaonkar | Power BI & Analytics Engineer</title>
+    <title>Mithil Nagaonkar | Power BI Developer & Data Analyst</title>
     <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
 <body>
 
+    <!-- Scroll Progress Bar -->
+    <div id="scroll-progress" aria-hidden="true"></div>
+
+    <!-- Ambient Light Blue & Purple Aurora Orbs -->
+    <div class="ambient-orbs" aria-hidden="true">
+        <span class="orb orb-1"></span>
+        <span class="orb orb-2"></span>
+        <span class="orb orb-3"></span>
+    </div>
+
     <!-- Interactive Data Canvas Background -->
     <canvas id="neural-canvas"></canvas>
 
     <!-- Header & Navigation -->
-    <header>
+    <header id="site-header">
         <div class="logo">Mithil <span class="highlight">Nagaonkar</span></div>
         <nav>
             <a href="#about">About</a>
-            <a href="#featured-projects">Featured Builds</a>
+            <a href="#featured-projects">Featured Projects</a>
             <a href="#experience">Experience</a>
-            <a href="#sectors">Sectors & Dashboards</a>
-            <a href="#skills">Tech Stack</a>
+            <a href="#sectors">Dashboards</a>
+            <a href="#skills">Skills</a>
             <a href="#contact">Contact</a>
         </nav>
         <div class="header-actions">
-            <button id="theme-toggle" aria-label="Toggle Dark/Light Mode">
+            <button id="theme-toggle" aria-label="Toggle Dark/Light Mode" title="Switch Theme">
                 <i class="fas fa-moon"></i>
             </button>
-            <a href="Mithil_N_Resume_PowerBI.pdf" download class="btn-resume">Resume <i class="fas fa-download"></i></a>
+            <a href="Mithil_N_Resume_PowerBI.pdf" download class="btn-resume magnetic">Resume <i class="fas fa-download"></i></a>
         </div>
     </header>
 
     <!-- Hero Section -->
     <section class="hero">
         <div class="hero-content">
-            <div class="status-badge">
-    <span class="pulse-dot"></span> Open to Power BI Developer & Data Analyst Roles
-</div>
-            <h1>Transforming Complex Data into <span class="highlight">Immersive Intelligence</span></h1>
-            <p>Power BI Developer & Data Analyst with 2+ years of experience delivering 25+ enterprise BI solutions across SAP, Microsoft Fabric, and Azure Power BI Embedded—cutting manual reporting by ~70% and integrating AI semantic assistants.</p>
-            <div class="hero-buttons">
-                <a href="#featured-projects" class="btn primary"><i class="fas fa-rocket"></i> View Case Studies</a>
-                <a href="#sectors" class="btn secondary">Explore Sectors</a>
-                <a href="#contact" class="btn secondary"><i class="fas fa-envelope"></i> Get in Touch</a>
+            <div class="status-badge hero-anim" style="--delay: 0.05s;">
+                <span class="pulse-dot"></span> Open to Power BI Developer & Data Analyst Roles
+            </div>
+            <h1 class="hero-anim" style="--delay: 0.16s;">
+                Turning Complex Data into <span class="highlight theme-shimmer">Clear Business Insights</span>
+            </h1>
+            <p class="hero-anim" style="--delay: 0.28s;">
+                Power BI Developer and Data Analyst with 2+ years of experience building 25+ business dashboards across SAP, Microsoft Fabric, and Azure Power BI Embedded—cutting manual reporting by ~70% and adding AI-powered analytics.
+            </p>
+            <div class="hero-buttons hero-anim" style="--delay: 0.4s;">
+                <a href="#featured-projects" class="btn primary magnetic"><i class="fas fa-rocket"></i> View Case Studies</a>
+                <a href="#sectors" class="btn secondary magnetic">Explore Dashboards</a>
+                <a href="#contact" class="btn secondary magnetic"><i class="fas fa-envelope"></i> Get in Touch</a>
+            </div>
+
+            <!-- Animated KPI Counter Strip -->
+            <div class="hero-stats hero-anim" style="--delay: 0.54s;">
+                <div class="stat-item">
+                    <span class="stat-number" data-target="25" data-suffix="+">0+</span>
+                    <span class="stat-label">Enterprise Dashboards</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat-item">
+                    <span class="stat-number" data-target="70" data-prefix="~" data-suffix="%">0%</span>
+                    <span class="stat-label">Manual Effort Cut</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat-item">
+                    <span class="stat-number" data-target="35" data-prefix="~" data-suffix="%">0%</span>
+                    <span class="stat-label">Model Size Optimized</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat-item">
+                    <span class="stat-number" data-target="2" data-suffix="+ Yrs">0+ Yrs</span>
+                    <span class="stat-label">BI & Analytics Experience</span>
+                </div>
             </div>
         </div>
     </section>
 
     <!-- About Section -->
     <section id="about" class="container">
-        <h2>Professional Architecture</h2>
+        <h2 class="reveal">What I Do</h2>
         <div class="about-grid">
-            <div class="about-card">
+            <div class="about-card tilt-card reveal" style="--stagger: 0;">
                 <div class="card-icon"><i class="fas fa-chart-line"></i></div>
-                <h3>End-to-End BI Engineering</h3>
-                <p>Architecting scalable Star & Galaxy schema models from SAP CDS Views, OData, SQL, MongoDB, and Microsoft Fabric with ~35% model size optimization via DAX Studio.</p>
+                <h3>End-to-End BI Development</h3>
+                <p>Building clean Star & Galaxy data models from SAP CDS Views, OData, SQL, MongoDB, and Microsoft Fabric—reducing model size by ~35% using DAX Studio.</p>
             </div>
-            <div class="about-card">
+            <div class="about-card tilt-card reveal" style="--stagger: 1;">
                 <div class="card-icon"><i class="fas fa-shield-alt"></i></div>
-                <h3>App-Owns-Data & Dynamic RLS</h3>
-                <p>Deploying zero-per-user-license Power BI Embedded architectures via Azure Service Principal alongside hierarchical Row-Level Security (RLS) governance.</p>
+                <h3>Embedded BI & Data Security</h3>
+                <p>Setting up Power BI Embedded (App-Owns-Data) with Azure Service Principal to avoid per-user license costs, backed by dynamic Row-Level Security (RLS).</p>
             </div>
-            <div class="about-card">
+            <div class="about-card tilt-card reveal" style="--stagger: 2;">
                 <div class="card-icon"><i class="fas fa-robot"></i></div>
-                <h3>AI & Semantic Model Integration</h3>
-                <p>Connecting Power BI semantic models with Google Gemini 2.5 Flash, FastAPI, and MCP Servers for read-only DAX generation, KPI verification, and live streaming insights.</p>
+                <h3>AI-Powered Analytics</h3>
+                <p>Connecting Power BI semantic models with Google Gemini 2.5 Flash, FastAPI, and MCP Servers for safe read-only DAX queries, KPI checks, and live insights.</p>
             </div>
         </div>
     </section>
 
-    <!-- Featured Engineering Case Studies Section -->
+    <!-- Featured Projects Section -->
     <section id="featured-projects" class="container">
-        <h2>Featured Engineering Case Studies</h2>
-        <p class="section-subtitle">Click any project card to open the complete architectural breakdown, walkthrough video, and technical implementation details.</p>
+        <h2 class="reveal">Featured Projects</h2>
+        <p class="section-subtitle reveal">Click any project card to view the full breakdown, walkthrough video, and technical details.</p>
 
         <div class="featured-grid">
-            <!-- Featured Project 1: AI Chatbot Integration -->
-            <article class="project-card featured-card" data-project-id="semantic-ai-assistant" tabindex="0" role="button" aria-label="Open Power BI Semantic Analytics Assistant case study">
+            <!-- Featured Project 1 -->
+            <article class="project-card featured-card tilt-card reveal" style="--stagger: 0;" data-project-id="semantic-ai-assistant" tabindex="0" role="button" aria-label="Open Power BI Semantic Analytics Assistant case study">
                 <div>
                     <div class="project-header">
                         <div class="card-icon"><i class="fas fa-robot"></i></div>
                         <span class="featured-badge"><i class="fas fa-sparkles"></i> AI + BI Flagship</span>
                     </div>
                     <h3>Power BI Semantic Analytics Assistant</h3>
-                    <p>Enterprise conversational analytics assistant connecting live Power BI Semantic Models with Google Gemini 2.5 Flash via FastAPI—translating natural language into verified read-only DAX queries with real-time SSE streaming and Chart.js visuals.</p>
+                    <p>An AI chat assistant built alongside live Power BI reports using Google Gemini 2.5 Flash and FastAPI—turning plain-English questions into verified read-only DAX queries with live streaming and Chart.js visuals.</p>
                 </div>
                 <div>
                     <div class="tech-stack">
@@ -95,21 +132,21 @@
                         <span>Chart.js</span>
                     </div>
                     <div class="card-cta">
-                        <span>Open Complete Case Study & Demo</span>
+                        <span>View Case Study & Demo</span>
                         <i class="fas fa-arrow-right"></i>
                     </div>
                 </div>
             </article>
 
-            <!-- Featured Project 2: Zero-Cost Financial ETL Pipeline -->
-            <article class="project-card featured-card" data-project-id="zero-cost-etl" tabindex="0" role="button" aria-label="Open Zero-Cost Automated Financial ETL Pipeline case study">
+            <!-- Featured Project 2 -->
+            <article class="project-card featured-card tilt-card reveal" style="--stagger: 1;" data-project-id="zero-cost-etl" tabindex="0" role="button" aria-label="Open Zero-Cost Automated Financial ETL Pipeline case study">
                 <div>
                     <div class="project-header">
                         <div class="card-icon"><i class="fas fa-cogs"></i></div>
                         <span class="featured-badge">Automation Pipeline</span>
                     </div>
-                    <h3>Zero-Cost Automated Financial ETL & Power BI Pipeline</h3>
-                    <p>End-to-end automated data pipeline consolidating 25+ daily Excel sales files without paid ETL tools—combining Outlook mail rules, Google Cloud Platform (GCP) Drive API, and Python (Pandas) directly inside Power BI refresh.</p>
+                    <h3>Zero-Cost Automated Financial ETL Pipeline</h3>
+                    <p>An automated pipeline that merges 25+ daily Excel sales files without paid ETL tools—combining Outlook mail rules, Google Drive API, and Python (Pandas) directly inside Power BI refresh.</p>
                 </div>
                 <div>
                     <div class="tech-stack">
@@ -119,21 +156,21 @@
                         <span>Outlook Automation</span>
                     </div>
                     <div class="card-cta">
-                        <span>Open Complete Case Study</span>
+                        <span>View Case Study</span>
                         <i class="fas fa-arrow-right"></i>
                     </div>
                 </div>
             </article>
 
-            <!-- Featured Project 3: SAP + Power BI Embedded RoW Compliance -->
-            <article class="project-card featured-card" data-project-id="row-compliance-embedded" tabindex="0" role="button" aria-label="Open Quality Asset Management & Regulatory Compliance case study">
+            <!-- Featured Project 3 -->
+            <article class="project-card featured-card tilt-card reveal" style="--stagger: 2;" data-project-id="row-compliance-embedded" tabindex="0" role="button" aria-label="Open Quality Asset Management & Regulatory Compliance case study">
                 <div>
                     <div class="project-header">
                         <div class="card-icon"><i class="fas fa-project-diagram"></i></div>
-                        <span class="featured-badge">Enterprise SAP Embedded</span>
+                        <span class="featured-badge">SAP Embedded</span>
                     </div>
-                    <h3>Quality Asset Management & RoW Compliance Suite</h3>
-                    <p>3-page Power BI Embedded solution inside a custom SAP application for city gas pipeline operations—preventing regulatory penalties with 7-day & 15-day Right-of-Way (RoW) expiry alerts across multiple Geographical Areas.</p>
+                    <h3>Quality Asset Management & RoW Compliance</h3>
+                    <p>A 3-page Power BI Embedded solution inside a custom SAP application for city gas pipeline operations—tracking 7-day and 15-day Right-of-Way (RoW) expiry alerts across multiple Geographical Areas.</p>
                 </div>
                 <div>
                     <div class="tech-stack">
@@ -143,7 +180,7 @@
                         <span>Dynamic RLS</span>
                     </div>
                     <div class="card-cta">
-                        <span>Open Complete Case Study</span>
+                        <span>View Case Study</span>
                         <i class="fas fa-arrow-right"></i>
                     </div>
                 </div>
@@ -153,182 +190,179 @@
 
     <!-- Experience Section -->
     <section id="experience" class="container">
-        <h2>Professional Experience</h2>
+        <h2 class="reveal">Work Experience</h2>
         <div class="timeline">
-            <div class="timeline-item">
+            <div class="timeline-item reveal" style="--stagger: 0;">
                 <div class="timeline-dot"></div>
-                <div class="timeline-content">
+                <div class="timeline-content tilt-card">
                     <h3>Data Analyst / Power BI Developer</h3>
                     <span class="company">Airdit Software Services Pvt Ltd | Jan 2025 – Present</span>
                     <ul>
-                        <li><strong>Quality Asset Management & Compliance (SAP + Power BI Embedded):</strong> Architected a 3-page embedded Power BI dashboard inside a custom SAP application for city gas pipeline operations with 7-day and 15-day Right-of-Way (RoW) permission expiry alerts and videography compliance tracking.</li>
-                        <li><strong>Procurement & Spend Optimization:</strong> Replaced manual Excel consolidation with automated SAP CDS View & OData dashboards, cutting weekly reporting effort by ~70% across CAPEX/OPEX spend and vendor SLAs.</li>
-                        <li><strong>Azure Power BI Embedded (App Owns Data):</strong> Configured Azure App Registration and Service Principal authentication to eliminate per-user Power BI license overhead for enterprise clients.</li>
-                        <li><strong>AI-Assisted Development & Retail Templates:</strong> Leveraged Power BI Copilot & MCP Servers for DAX verification, built reusable Retail & FMCG templates across 50+ stores (~50% faster deployment), and delivered aviation safety dashboards for 3+ domestic and international airlines.</li>
+                        <li><strong>Quality Asset Management & Compliance (SAP + Power BI Embedded):</strong> Built a 3-page embedded Power BI dashboard inside a custom SAP app for city gas pipeline operations with 7-day and 15-day RoW expiry alerts and videography compliance tracking.</li>
+                        <li><strong>Procurement & Spend Reporting:</strong> Replaced manual Excel consolidation with automated SAP CDS View & OData dashboards, cutting weekly reporting effort by ~70% across CAPEX/OPEX spend and vendor SLAs.</li>
+                        <li><strong>Azure Power BI Embedded (App-Owns-Data):</strong> Configured Azure App Registration and Service Principal authentication to remove per-user Power BI license costs for client users.</li>
+                        <li><strong>AI-Assisted Development & Reusable Templates:</strong> Used Power BI Copilot & MCP Servers for DAX checks, created reusable Retail & FMCG templates across 50+ stores (~50% faster delivery), and built aviation safety dashboards for 3+ airlines.</li>
                     </ul>
                 </div>
             </div>
-            <div class="timeline-item">
+            <div class="timeline-item reveal" style="--stagger: 1;">
                 <div class="timeline-dot"></div>
-                <div class="timeline-content">
+                <div class="timeline-content tilt-card">
                     <h3>Data Analyst Intern</h3>
                     <span class="company">Mentorness | Jun 2024 – Jul 2024</span>
-                    <p>Analyzed hospitality booking and cancellation datasets using SQL (CTEs, window functions, and multi-table joins) to pinpoint seasonal demand shifts and service bottlenecks.</p>
+                    <p>Analyzed hotel booking and cancellation data using SQL (CTEs, window functions, and joins) to identify seasonal demand trends and service bottlenecks.</p>
                 </div>
             </div>
-            <div class="timeline-item">
+            <div class="timeline-item reveal" style="--stagger: 2;">
                 <div class="timeline-dot"></div>
-                <div class="timeline-content">
+                <div class="timeline-content tilt-card">
                     <h3>Data Science Intern</h3>
                     <span class="company">Flip Robo Technologies | Apr 2023 – Oct 2023</span>
-                    <p>Cleaned and analyzed high-volume customer behavioral data in Python (Pandas, NumPy) and built a customer churn prediction model achieving 80% accuracy.</p>
+                    <p>Cleaned and analyzed customer behavior datasets in Python (Pandas, NumPy) and built a customer churn prediction model with 80% accuracy.</p>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Sectors & Solutions Section -->
+    <!-- Dashboards & Industry Solutions Section -->
     <section id="sectors" class="container">
-        <h2>Industry Sectors & Dashboard Architecture</h2>
-        <p class="section-subtitle">Categorized enterprise reporting suites built for complex multi-source SAP and cloud data streams. Click any solution to view details.</p>
+        <h2 class="reveal">Dashboards & Industry Solutions</h2>
+        <p class="section-subtitle reveal">Client and internal reporting solutions built across SAP and cloud data sources. Click any card to view details.</p>
 
         <!-- SECTOR 1: OIL & GAS -->
         <div class="sector-block">
-            <h3 class="sector-title"><i class="fas fa-industry"></i> Oil & Gas Enterprise Suite (10 Core Solutions)</h3>
+            <h3 class="sector-title reveal"><i class="fas fa-industry"></i> Oil & Gas Solutions (4 Core Dashboards)</h3>
             <div class="project-grid">
-                <div class="project-card" data-project-id="purchase-dashboard" tabindex="0" role="button">
+                <div class="project-card tilt-card reveal" style="--stagger: 0;" data-project-id="purchase-dashboard" tabindex="0" role="button">
                     <div>
                         <div class="project-header"><div class="card-icon"><i class="fas fa-shopping-cart"></i></div></div>
                         <h4>1. Purchase Dashboard</h4>
-                        <p>Tracks material and service purchase orders, CAPEX vs. OPEX spend, vendor fulfillment rates, and SLA variances directly from SAP CDS Views.</p>
+                        <p>Tracks material and service purchase orders, CAPEX vs. OPEX spend, vendor delivery rates, and SLA delays directly from SAP CDS Views.</p>
                     </div>
                     <div>
                         <div class="tech-stack"><span>SAP CDS</span><span>PO Tracking</span></div>
                         <div class="card-cta"><span>View Details</span><i class="fas fa-arrow-right"></i></div>
                     </div>
                 </div>
-                <div class="project-card" data-project-id="inventory-dashboard" tabindex="0" role="button">
+                <div class="project-card tilt-card reveal" style="--stagger: 1;" data-project-id="inventory-dashboard" tabindex="0" role="button">
                     <div>
                         <div class="project-header"><div class="card-icon"><i class="fas fa-warehouse"></i></div></div>
                         <h4>2. Inventory Management</h4>
-                        <p>Monitors stock levels, warehouse valuations, stock turnover ratios, and material aging across multiple plants.</p>
+                        <p>Tracks stock levels, warehouse valuation, inventory turnover, and material aging across multiple plants.</p>
                     </div>
                     <div>
                         <div class="tech-stack"><span>SAP MM</span><span>Material Aging</span></div>
                         <div class="card-cta"><span>View Details</span><i class="fas fa-arrow-right"></i></div>
                     </div>
                 </div>
-                <div class="project-card" data-project-id="crm-dashboard" tabindex="0" role="button">
-                    <div>
-                        <div class="project-header"><div class="card-icon"><i class="fas fa-headset"></i></div></div>
-                        <h4>3. CRM & Feedback Mgt</h4>
-                        <p>Analyzes customer satisfaction ratings, grievance resolution lifecycles, and service ticket trends.</p>
-                    </div>
-                    <div>
-                        <div class="tech-stack"><span>CSAT</span><span>Ticket Lifecycle</span></div>
-                        <div class="card-cta"><span>View Details</span><i class="fas fa-arrow-right"></i></div>
-                    </div>
-                </div>
-                <div class="project-card" data-project-id="incident-dashboard" tabindex="0" role="button">
+                <div class="project-card tilt-card reveal" style="--stagger: 2;" data-project-id="incident-dashboard" tabindex="0" role="button">
                     <div>
                         <div class="project-header"><div class="card-icon"><i class="fas fa-exclamation-triangle"></i></div></div>
-                        <h4>4. Incident Management</h4>
-                        <p>Safety and operational incident tracking dashboard measuring root causes and hazard mitigations.</p>
+                        <h4>3. Incident Management</h4>
+                        <p>Safety and operational incident tracking dashboard covering root causes, near-misses, and hazard closures.</p>
                     </div>
                     <div>
-                        <div class="tech-stack"><span>HSE KPIs</span><span>Risk Mitigation</span></div>
+                        <div class="tech-stack"><span>HSE KPIs</span><span>Risk Tracking</span></div>
                         <div class="card-cta"><span>View Details</span><i class="fas fa-arrow-right"></i></div>
                     </div>
                 </div>
-                <div class="project-card" data-project-id="qam-dashboard" tabindex="0" role="button">
+                <div class="project-card tilt-card reveal" style="--stagger: 3;" data-project-id="qam-dashboard" tabindex="0" role="button">
                     <div>
                         <div class="project-header"><div class="card-icon"><i class="fas fa-clipboard-check"></i></div></div>
-                        <h4>5. Quality Assurance (QAM)</h4>
-                        <p>Evaluates inspection lots, RoW permission expiries, pipeline laying videography compliance, and defect rejection logs.</p>
+                        <h4>4. Quality Assurance (QAM)</h4>
+                        <p>Tracks inspection lots, RoW permission expiries, pipeline laying videography compliance, and defect rejection logs.</p>
                     </div>
                     <div>
                         <div class="tech-stack"><span>SAP QM</span><span>RoW Compliance</span></div>
                         <div class="card-cta"><span>View Details</span><i class="fas fa-arrow-right"></i></div>
                     </div>
                 </div>
-                <div class="project-card" data-project-id="tipm-dashboard" tabindex="0" role="button">
+            </div>
+        </div>
+
+        <!-- SECTOR 2: INTERNAL PRODUCT DASHBOARDS -->
+        <div class="sector-block" style="margin-top: 60px;">
+            <h3 class="sector-title reveal"><i class="fas fa-cubes"></i> Internal Product Dashboards</h3>
+            <p class="sector-note reveal">Reusable internal product dashboards designed for enterprise SAP and IT modules.</p>
+            <div class="project-grid">
+                <div class="project-card tilt-card reveal" style="--stagger: 0;" data-project-id="tipm-dashboard" tabindex="0" role="button">
                     <div>
                         <div class="project-header"><div class="card-icon"><i class="fas fa-tools"></i></div></div>
-                        <h4>6. Technical Inspection & Plant Maint. (TIPM)</h4>
-                        <p>Tracks equipment health, OEE metrics, MTBF/MTTR ratios, and scheduled maintenance cycles.</p>
+                        <h4>1. Technical Inspection & Plant Maint. (AIPM)</h4>
+                        <p>Tracks equipment health, OEE metrics, MTBF/MTTR ratios, and scheduled plant maintenance cycles.</p>
                     </div>
                     <div>
-                        <div class="tech-stack"><span>OEE</span><span>MTBF / MTTR</span></div>
+                        <div class="tech-stack"><span>Internal Product</span><span>OEE</span><span>MTBF / MTTR</span></div>
                         <div class="card-cta"><span>View Details</span><i class="fas fa-arrow-right"></i></div>
                     </div>
                 </div>
-                <div class="project-card" data-project-id="rrm-dashboard" tabindex="0" role="button">
+                <div class="project-card tilt-card reveal" style="--stagger: 1;" data-project-id="rrm-dashboard" tabindex="0" role="button">
                     <div>
                         <div class="project-header"><div class="card-icon"><i class="fas fa-file-invoice-dollar"></i></div></div>
-                        <h4>7. Billing & Revenue (RRM)</h4>
-                        <p>Provides deep financial transparency into enterprise billing cycles, outstanding receivables, and DSO.</p>
+                        <h4>2. Billing & Revenue (RRM)</h4>
+                        <p>Provides clear visibility into billing cycles, pending receivables, and Days Sales Outstanding (DSO).</p>
                     </div>
                     <div>
-                        <div class="tech-stack"><span>Revenue</span><span>DSO Tracking</span></div>
+                        <div class="tech-stack"><span>Internal Product</span><span>Revenue</span><span>DSO</span></div>
                         <div class="card-cta"><span>View Details</span><i class="fas fa-arrow-right"></i></div>
                     </div>
                 </div>
-                <div class="project-card" data-project-id="mdg-dashboard" tabindex="0" role="button">
+                <div class="project-card tilt-card reveal" style="--stagger: 2;" data-project-id="mdg-dashboard" tabindex="0" role="button">
                     <div>
                         <div class="project-header"><div class="card-icon"><i class="fas fa-database"></i></div></div>
-                        <h4>8. Master Data Governance (MDG)</h4>
-                        <p>Monitors data quality, master record creation workflows, and approval bottlenecks across material/vendor masters.</p>
+                        <h4>3. Master Data Governance (MDG)</h4>
+                        <p>Tracks data quality, master record creation workflows, and approval delays across material and vendor masters.</p>
                     </div>
                     <div>
-                        <div class="tech-stack"><span>Data Quality</span><span>Governance</span></div>
+                        <div class="tech-stack"><span>Internal Product</span><span>Data Quality</span></div>
                         <div class="card-cta"><span>View Details</span><i class="fas fa-arrow-right"></i></div>
                     </div>
                 </div>
-                <div class="project-card" data-project-id="it-dashboard" tabindex="0" role="button">
+                <div class="project-card tilt-card reveal" style="--stagger: 3;" data-project-id="it-dashboard" tabindex="0" role="button">
                     <div>
                         <div class="project-header"><div class="card-icon"><i class="fas fa-laptop-code"></i></div></div>
-                        <h4>9. IT Analytics</h4>
-                        <p>Monitors application performance, user adoption rates, crash logs, and session behaviors.</p>
+                        <h4>4. IT Analytics</h4>
+                        <p>Monitors application performance, active user adoption, crash logs, and session trends.</p>
                     </div>
                     <div>
-                        <div class="tech-stack"><span>Telemetry</span><span>Crash Analysis</span></div>
+                        <div class="tech-stack"><span>Internal Product</span><span>App Telemetry</span></div>
                         <div class="card-cta"><span>View Details</span><i class="fas fa-arrow-right"></i></div>
                     </div>
                 </div>
-                <div class="project-card" data-project-id="vim-dashboard" tabindex="0" role="button">
+                <div class="project-card tilt-card reveal" style="--stagger: 4;" data-project-id="vim-dashboard" tabindex="0" role="button">
                     <div>
                         <div class="project-header"><div class="card-icon"><i class="fas fa-truck-loading"></i></div></div>
-                        <h4>10. Supplier Portal - VIM</h4>
-                        <p>Streamlines vendor invoice processing pipelines, tracks blockages, and payment clearance statuses.</p>
+                        <h4>5. Supplier Portal – VIM</h4>
+                        <p>Tracks vendor invoice processing, blocked invoices, and payment clearance status.</p>
                     </div>
                     <div>
-                        <div class="tech-stack"><span>OpenText VIM</span><span>Invoice Processing</span></div>
+                        <div class="tech-stack"><span>Internal Product</span><span>OpenText VIM</span></div>
                         <div class="card-cta"><span>View Details</span><i class="fas fa-arrow-right"></i></div>
                     </div>
                 </div>
             </div>
         </div>
 
-        <!-- SECTOR 2: AVIATION & TRANSPORT -->
+        <!-- SECTOR 3: AVIATION & TRANSPORT -->
         <div class="sector-block" style="margin-top: 60px;">
-            <h3 class="sector-title"><i class="fas fa-plane"></i> Aviation & Airline Safety Systems</h3>
+            <h3 class="sector-title reveal"><i class="fas fa-plane"></i> Aviation & Airline Safety Systems</h3>
             <div class="project-grid">
-                <div class="project-card" data-project-id="aviation-medical" tabindex="0" role="button">
+                <div class="project-card tilt-card reveal" style="--stagger: 0;" data-project-id="aviation-medical" tabindex="0" role="button">
                     <div>
                         <div class="project-header"><div class="card-icon"><i class="fas fa-plane-departure"></i></div></div>
                         <h4>Flight Emergency & Medical Triage</h4>
-                        <p>Comprehensive monitoring system for 3+ domestic and international carriers tracking in-flight health emergencies and diversions.</p>
+                        <p>Reporting system for 3+ domestic and international airlines tracking in-flight medical emergencies and flight diversions.</p>
                     </div>
                     <div>
                         <div class="tech-stack"><span>Power BI</span><span>Dynamic RLS</span><span>Time Intelligence</span></div>
                         <div class="card-cta"><span>View Details</span><i class="fas fa-arrow-right"></i></div>
                     </div>
                 </div>
-                <div class="project-card" data-project-id="aviation-crew" tabindex="0" role="button">
+                <div class="project-card tilt-card reveal" style="--stagger: 1;" data-project-id="aviation-crew" tabindex="0" role="button">
                     <div>
                         <div class="project-header"><div class="card-icon"><i class="fas fa-shield-alt"></i></div></div>
                         <h4>Crew Safety & Incident Protocols</h4>
-                        <p>Real-time analytics portal tracking safety compliance, crew hazard reports, and regulatory audit checklists.</p>
+                        <p>Analytics portal tracking safety compliance, crew hazard reports, and regulatory audit checklists.</p>
                     </div>
                     <div>
                         <div class="tech-stack"><span>Safety Audits</span><span>Compliance KPIs</span></div>
@@ -341,23 +375,23 @@
 
     <!-- Skills Section -->
     <section id="skills" class="container">
-        <h2>Technical Arsenal</h2>
+        <h2 class="reveal">Technical Skills</h2>
         <div class="skills-container">
-            <div class="skill-group">
-                <h3>BI, Modeling & AI Tooling</h3>
+            <div class="skill-group reveal" style="--stagger: 0;">
+                <h3>BI, Data Modeling & AI Tools</h3>
                 <div class="pill-container">
                     <span class="skill-pill">Power BI Desktop / Service (PPU)</span>
                     <span class="skill-pill">Power BI Embedded (App Owns Data)</span>
-                    <span class="skill-pill">Advanced DAX & Time Intelligence</span>
+                    <span class="skill-pill">DAX & Time Intelligence</span>
                     <span class="skill-pill">Star & Galaxy Schema Modeling</span>
-                    <span class="skill-pill">DAX Studio (VertiPaq Optimization)</span>
+                    <span class="skill-pill">DAX Studio (Performance Tuning)</span>
                     <span class="skill-pill">Custom HTML / SVG Visuals</span>
                     <span class="skill-pill">Power BI Copilot & MCP Servers</span>
                     <span class="skill-pill">Google Gemini API & Function Calling</span>
                 </div>
             </div>
-            <div class="skill-group">
-                <h3>Cloud, Databases & Integration</h3>
+            <div class="skill-group reveal" style="--stagger: 1;">
+                <h3>Cloud, Databases & Data Sources</h3>
                 <div class="pill-container">
                     <span class="skill-pill">Microsoft Azure (App Registration / Service Principal)</span>
                     <span class="skill-pill">Microsoft Fabric (Lakehouse, Warehouse, OneLake)</span>
@@ -368,8 +402,8 @@
                     <span class="skill-pill">REST APIs & XMLA Endpoints</span>
                 </div>
             </div>
-            <div class="skill-group">
-                <h3>Programming, Backend & Governance</h3>
+            <div class="skill-group reveal" style="--stagger: 2;">
+                <h3>Programming, Backend & Security</h3>
                 <div class="pill-container">
                     <span class="skill-pill">Python (FastAPI, Pandas, NumPy)</span>
                     <span class="skill-pill">SQL (CTEs, Window Functions)</span>
@@ -384,28 +418,28 @@
 
     <!-- Contact Section -->
     <section id="contact" class="container">
-    <h2>Let's Build Together</h2>
-    <p class="section-subtitle">Actively open to Power BI Developer and Data Analyst opportunities. Let's connect!</p>
-        <div class="hero-buttons" style="justify-content: center; margin-top: 30px;">
-            <a href="mailto:mithil.nagaonkar01@gmail.com" class="btn primary"><i class="fas fa-envelope"></i> Email</a>
-            <a href="https://www.linkedin.com/in/mithil-nagaonkar" target="_blank" class="btn secondary"><i class="fab fa-linkedin"></i> LinkedIn</a>
-            <a href="https://github.com/mithil3599" target="_blank" class="btn secondary"><i class="fab fa-github"></i> GitHub</a>
+        <h2 class="reveal">Get in Touch</h2>
+        <p class="section-subtitle reveal">Open to Power BI Developer and Data Analyst opportunities. Feel free to reach out.</p>
+        <div class="hero-buttons reveal" style="justify-content: center; margin-top: 30px;">
+            <a href="mailto:mithil.nagaonkar01@gmail.com" class="btn primary magnetic"><i class="fas fa-envelope"></i> Email</a>
+            <a href="https://www.linkedin.com/in/mithil-nagaonkar" target="_blank" class="btn secondary magnetic"><i class="fab fa-linkedin"></i> LinkedIn</a>
+            <a href="https://github.com/mithil3599" target="_blank" class="btn secondary magnetic"><i class="fab fa-github"></i> GitHub</a>
         </div>
     </section>
 
     <!-- Footer -->
     <footer>
-    <div class="footer-content">
-        <p>&copy; 2026 Mithil Nagaonkar — Power BI Developer & Data Analyst.</p>
+        <div class="footer-content">
+            <p>&copy; 2026 Mithil Nagaonkar — Power BI Developer & Data Analyst.</p>
             <div class="social-links">
-                <a href="https://www.linkedin.com/in/mithil-nagaonkar" target="_blank"><i class="fab fa-linkedin"></i></a>
-                <a href="https://github.com/mithil3599" target="_blank"><i class="fab fa-github"></i></a>
-                <a href="mailto:mithil.nagaonkar01@gmail.com"><i class="fas fa-envelope"></i></a>
+                <a href="https://www.linkedin.com/in/mithil-nagaonkar" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                <a href="https://github.com/mithil3599" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                <a href="mailto:mithil.nagaonkar01@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
             </div>
         </div>
     </footer>
 
-    <!-- Complete Project Detail Modal Overlay -->
+    <!-- Project Detail Modal Overlay -->
     <div id="project-modal" class="modal-overlay" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modal-title">
         <div class="modal-container">
             <div class="modal-topbar">
@@ -420,49 +454,174 @@
         </div>
     </div>
 
-    <!-- Interactive Scripts: Theme, Neural Canvas & Project Detail Drawer -->
+    <!-- Interactive Scripts: Theme, Motion Engine, Interactive Canvas & Project Modal -->
     <script>
-        // 1. Theme Toggle
+        const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+        // 1. Theme Toggle (Light Mode is Default)
         const toggleBtn = document.getElementById('theme-toggle');
         const icon = toggleBtn.querySelector('i');
-        
+
         toggleBtn.addEventListener('click', () => {
-            document.body.classList.toggle('light-mode');
-            const isLight = document.body.classList.contains('light-mode');
-            icon.className = isLight ? 'fas fa-sun' : 'fas fa-moon';
+            document.body.classList.toggle('dark-mode');
+            const isDark = document.body.classList.contains('dark-mode');
+            icon.className = isDark ? 'fas fa-sun' : 'fas fa-moon';
+            toggleBtn.classList.add('spin-once');
+            setTimeout(() => toggleBtn.classList.remove('spin-once'), 450);
         });
 
-        // 2. Complete Project Details Repository
+        // 2. Scroll Progress Bar + Header Elevation + Active Nav Highlight
+        const progressBar = document.getElementById('scroll-progress');
+        const header = document.getElementById('site-header');
+        const navLinks = document.querySelectorAll('nav a');
+        const sections = document.querySelectorAll('section[id]');
+
+        function handleScroll() {
+            const scrollTop = window.scrollY;
+            const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+            const progress = docHeight > 0 ? (scrollTop / docHeight) * 100 : 0;
+            progressBar.style.width = `${progress}%`;
+
+            header.classList.toggle('scrolled', scrollTop > 20);
+
+            let currentId = '';
+            sections.forEach(sec => {
+                if (scrollTop >= sec.offsetTop - 160) {
+                    currentId = sec.id;
+                }
+            });
+            navLinks.forEach(link => {
+                link.classList.toggle('active', link.getAttribute('href') === `#${currentId}`);
+            });
+        }
+        window.addEventListener('scroll', handleScroll, { passive: true });
+        handleScroll();
+
+        // 3. Staggered Scroll-Reveal Observer
+        const revealElements = document.querySelectorAll('.reveal');
+        if (!prefersReducedMotion && 'IntersectionObserver' in window) {
+            const revealObserver = new IntersectionObserver((entries, observer) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('visible');
+                        observer.unobserve(entry.target);
+                    }
+                });
+            }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+
+            revealElements.forEach(el => revealObserver.observe(el));
+        } else {
+            revealElements.forEach(el => el.classList.add('visible'));
+        }
+
+        // 4. Animated Hero KPI Counters
+        const statNumbers = document.querySelectorAll('.stat-number');
+        function animateCounter(el) {
+            const target = parseInt(el.dataset.target, 10);
+            const prefix = el.dataset.prefix || '';
+            const suffix = el.dataset.suffix || '';
+            if (prefersReducedMotion) {
+                el.textContent = `${prefix}${target}${suffix}`;
+                return;
+            }
+            const duration = 1400;
+            const startTime = performance.now();
+
+            function step(now) {
+                const elapsed = now - startTime;
+                const ratio = Math.min(elapsed / duration, 1);
+                // Smooth easeOutExpo curve
+                const eased = ratio === 1 ? 1 : 1 - Math.pow(2, -10 * ratio);
+                const value = Math.round(eased * target);
+                el.textContent = `${prefix}${value}${suffix}`;
+                if (ratio < 1) requestAnimationFrame(step);
+            }
+            requestAnimationFrame(step);
+        }
+
+        const statsContainer = document.querySelector('.hero-stats');
+        if (statsContainer && 'IntersectionObserver' in window) {
+            const statsObserver = new IntersectionObserver((entries, obs) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        statNumbers.forEach(animateCounter);
+                        obs.unobserve(entry.target);
+                    }
+                });
+            }, { threshold: 0.3 });
+            statsObserver.observe(statsContainer);
+        } else {
+            statNumbers.forEach(animateCounter);
+        }
+
+        // 5. 3D Perspective Tilt + Cursor Spotlight on Cards
+        if (!prefersReducedMotion && window.matchMedia('(pointer: fine)').matches) {
+            document.querySelectorAll('.tilt-card').forEach(card => {
+                card.addEventListener('mousemove', (e) => {
+                    const rect = card.getBoundingClientRect();
+                    const x = e.clientX - rect.left;
+                    const y = e.clientY - rect.top;
+
+                    card.style.setProperty('--mouse-x', `${x}px`);
+                    card.style.setProperty('--mouse-y', `${y}px`);
+
+                    const centerX = rect.width / 2;
+                    const centerY = rect.height / 2;
+                    const rotateX = ((y - centerY) / centerY) * -4.5;
+                    const rotateY = ((x - centerX) / centerX) * 4.5;
+
+                    card.style.transform = `perspective(900px) rotateX(${rotateX.toFixed(2)}deg) rotateY(${rotateY.toFixed(2)}deg) translateY(-5px)`;
+                });
+
+                card.addEventListener('mouseleave', () => {
+                    card.style.transform = '';
+                });
+            });
+
+            // 6. Magnetic Pull Effect on Buttons
+            document.querySelectorAll('.magnetic').forEach(btn => {
+                btn.addEventListener('mousemove', (e) => {
+                    const rect = btn.getBoundingClientRect();
+                    const dx = (e.clientX - (rect.left + rect.width / 2)) * 0.18;
+                    const dy = (e.clientY - (rect.top + rect.height / 2)) * 0.22;
+                    btn.style.transform = `translate(${dx.toFixed(1)}px, ${dy.toFixed(1)}px)`;
+                });
+                btn.addEventListener('mouseleave', () => {
+                    btn.style.transform = '';
+                });
+            });
+        }
+
+        // 7. Project Details Repository
         const PROJECT_DETAILS = {
             "semantic-ai-assistant": {
-                category: "AI + Business Intelligence Architecture",
+                category: "AI + Business Intelligence",
                 title: "Power BI Semantic Analytics Assistant",
-                subtitle: "Enterprise conversational analytics connecting Microsoft Power BI Semantic Models with Google Gemini 2.5 Flash via FastAPI.",
+                subtitle: "A conversational analytics tool connecting Power BI Semantic Models with Google Gemini 2.5 Flash via FastAPI.",
                 video: {
                     youtubeId: "gihgdSxqoxI",
                     watchUrl: "https://youtu.be/gihgdSxqoxI",
-                    // Optional local thumbnail path (e.g., "assets/ai-assistant-thumb.jpg"); falls back to YouTube thumbnail automatically
                     customThumbnail: "",
-                    caption: "Walkthrough of live semantic schema grounding, read-only DAX execution, SSE streaming, and Chart.js visuals."
+                    caption: "Demo showing live schema discovery, read-only DAX execution, SSE streaming, and Chart.js visuals."
                 },
-                overview: "An enterprise conversational analytics solution that embeds an AI assistant alongside a live Power BI report. Business stakeholders can ask natural-language questions and receive verified, DAX-backed KPIs, comparison tables, interactive Chart.js visualizations, and operational recommendations in real time—without hallucinations or stale exports.",
+                overview: "An embedded AI assistant placed alongside a live Power BI report. Business users can ask questions in plain English and get accurate, DAX-backed KPIs, comparison tables, interactive Chart.js charts, and clear next steps in real time—without relying on static exports.",
                 metrics: [
-                    { label: "Query Accuracy", value: "100% DAX-Grounded" },
-                    { label: "Security Gate", value: "Strict Read-Only" },
-                    { label: "Streaming UX", value: "Real-Time SSE" },
+                    { label: "Query Accuracy", value: "100% DAX-Backed" },
+                    { label: "Security Gate", value: "Read-Only Only" },
+                    { label: "Response UX", value: "Real-Time SSE" },
                     { label: "Model Temp", value: "0.1 Deterministic" }
                 ],
                 problems: [
-                    "<strong>Static Visual Limitations:</strong> Stakeholders frequently needed ad-hoc period-over-period comparisons or max-date snapshots not built into existing visuals, creating BI ticket backlogs.",
-                    "<strong>DAX & Schema Barrier:</strong> Business leaders cannot write DAX or navigate star-schema relationships, hidden keys, and calculated measures independently.",
-                    "<strong>LLM Hallucination Risk:</strong> Generic prompts without live semantic model grounding produce inaccurate financial math and ignore official business KPI definitions.",
-                    "<strong>Disconnected Workflow:</strong> Switching between Power BI and external chat tools breaks analytical flow."
+                    "<strong>Static Visual Limits:</strong> Users often needed quick period-over-period comparisons or latest-date numbers that were not built into existing charts, leading to extra BI requests.",
+                    "<strong>DAX & Schema Barrier:</strong> Business leaders cannot write DAX or navigate table relationships and hidden keys on their own.",
+                    "<strong>AI Accuracy Risk:</strong> Standard LLM prompts without live model metadata can miscalculate numbers or ignore official KPI formulas.",
+                    "<strong>Tool Switching:</strong> Moving back and forth between Power BI and external chat tools slows down analysis."
                 ],
                 solutions: [
-                    "<strong>Direct Semantic Model Grounding:</strong> Inspects live model metadata via <code>INFO.VIEW.MEASURES()</code> and <code>INFO.VIEW.COLUMNS()</code> to reuse approved KPI formulas and filter out hidden technical keys.",
-                    "<strong>Autonomous Read-Only DAX Generation:</strong> Uses Google Gemini 2.5 Flash Function Calling to write valid <code>EVALUATE</code> DAX queries, execute them via the Power BI REST API, and self-correct automatically on syntax errors.",
-                    "<strong>App-Owns-Data Embedded Stage:</strong> Pairs the Power BI Client JS SDK with a resizable floating analytics drawer featuring KPI cards, Markdown comparison tables, and instant Bar/Line/Pie chart switching.",
-                    "<strong>Low-Latency Caching & SSE Streaming:</strong> Pre-warms the semantic model schema at startup, caches executive summaries, and streams live execution progress word-by-word via Server-Sent Events."
+                    "<strong>Live Semantic Model Grounding:</strong> Reads live model metadata using <code>INFO.VIEW.MEASURES()</code> and <code>INFO.VIEW.COLUMNS()</code> to reuse approved KPI formulas and hide technical keys.",
+                    "<strong>Read-Only DAX Execution:</strong> Uses Google Gemini 2.5 Flash Function Calling to write valid <code>EVALUATE</code> DAX queries, run them via the Power BI REST API, and fix syntax errors automatically.",
+                    "<strong>Embedded Report + Chat Drawer:</strong> Combines the Power BI Client JS SDK with a resizable analytics drawer featuring KPI cards, comparison tables, and Bar/Line/Pie chart switching.",
+                    "<strong>Fast Caching & Streaming:</strong> Pre-loads the model schema at startup, caches executive summaries, and streams responses word-by-word using Server-Sent Events (SSE)."
                 ],
                 architectureDiagram: `┌──────────────────────────────────────────────────────────────────────────────┐
 │                     1. FRONTEND EXPERIENCE (Interactive UI)                  │
@@ -492,62 +651,62 @@
 │  • Google Gemini 2.5 Flash (Schema Reasoning & Structured Visual Formatting) │
 └──────────────────────────────────────────────────────────────────────────────┘`,
                 guardrails: [
-                    "<strong>Read-Only Security Gate:</strong> Every query must start with <code>EVALUATE</code> (or <code>DEFINE ... EVALUATE</code>) and is blocked if mutating keywords (<code>DROP</code>, <code>CREATE</code>, <code>ALTER</code>, <code>DELETE</code>, <code>INSERT</code>, <code>UPDATE</code>) appear.",
-                    "<strong>100-Row Output Cap & Retry Resilience:</strong> Caps returned rows at 100 for low latency and automatically retries transient 429/503 API spikes.",
-                    "<strong>Zero Fabricated Visuals:</strong> Every chart is rendered strictly from exact numerical arrays returned by live DAX execution."
+                    "<strong>Read-Only Security Check:</strong> Every query must start with <code>EVALUATE</code> (or <code>DEFINE ... EVALUATE</code>) and is blocked if write keywords (<code>DROP</code>, <code>CREATE</code>, <code>ALTER</code>, <code>DELETE</code>, <code>INSERT</code>, <code>UPDATE</code>) appear.",
+                    "<strong>100-Row Limit & Retry Logic:</strong> Caps output at 100 rows for speed and retries temporary 429/503 API errors automatically.",
+                    "<strong>Verified Charts Only:</strong> Every chart is plotted strictly from exact numbers returned by live DAX queries."
                 ],
                 useCases: [
-                    { title: "Executive Overview", desc: "One-click Summary runs targeted DAX queries for headline totals and top segments, returning KPI cards, a table, and an overview chart." },
-                    { title: "Max-Date Snapshot", desc: "Dynamically detects the latest transaction date in the model and compares YTD performance up to that exact date against prior periods." },
-                    { title: "On-Demand Visualization & Drilldown", desc: "Uses TOPN DAX ranking for instant Chart.js visuals (with PNG/CSV export) and generates 3 context-aware follow-up pills." }
+                    { title: "Executive Overview", desc: "One-click summary runs targeted DAX queries for key totals and top segments, returning KPI cards, a table, and a chart." },
+                    { title: "Latest-Date Comparison", desc: "Finds the most recent transaction date in the model and compares YTD numbers up to that exact date against prior periods." },
+                    { title: "On-Demand Charts & Follow-Ups", desc: "Uses TOPN DAX ranking for instant Chart.js visuals (with PNG/CSV export) and suggests 3 relevant follow-up questions." }
                 ],
                 techStack: ["Python", "FastAPI", "Google Gemini 2.5 Flash", "Power BI REST API", "Power BI Client JS SDK", "DAX", "Azure AD (MSAL)", "Server-Sent Events (SSE)", "Chart.js", "Marked.js"]
             },
             "zero-cost-etl": {
-                category: "Data Engineering & Automation Pipeline",
-                title: "Zero-Cost Automated Financial ETL & Power BI Pipeline",
-                subtitle: "Automated ingestion and consolidation of 25+ daily Excel sales files into live MoM/YoY Power BI dashboards without paid ETL infrastructure.",
-                overview: "Designed and deployed an end-to-end automated financial data pipeline that eliminates manual daily spreadsheet compilation across 25+ regional sales files using Outlook automation rules, Google Cloud Platform (GCP) Drive API, and Python (Pandas) integrated directly into Power BI.",
+                category: "Data Engineering & Automation",
+                title: "Zero-Cost Automated Financial ETL Pipeline",
+                subtitle: "Automated collection and merging of 25+ daily Excel sales files into live MoM/YoY Power BI dashboards with zero paid ETL tools.",
+                overview: "Built an automated financial data pipeline that removes daily manual Excel work across 25+ regional sales files using Outlook mail rules, Google Cloud Platform (GCP) Drive API, and Python (Pandas) directly inside Power BI.",
                 metrics: [
-                    { label: "Infrastructure Cost", value: "₹0 / Zero-License" },
-                    { label: "Daily Files Automated", value: "25+ Excel Workbooks" },
-                    { label: "Manual Effort Saved", value: "~70% Reduction" },
-                    { label: "Reporting Cadence", value: "Automated Daily" }
+                    { label: "Tool Cost", value: "₹0 / Zero-License" },
+                    { label: "Daily Files", value: "25+ Excel Workbooks" },
+                    { label: "Time Saved", value: "~70% Reduction" },
+                    { label: "Schedule", value: "Automated Daily" }
                 ],
                 problems: [
-                    "<strong>Fragmented Daily Inputs:</strong> Over 25 separate Excel sales attachments arrived daily via email, requiring hours of manual downloading, cleaning, and copy-pasting.",
-                    "<strong>Zero Paid ETL Budget:</strong> Needed enterprise reliability and schema validation without procuring expensive third-party integration platforms."
+                    "<strong>Manual Daily Work:</strong> Over 25 separate Excel sales files arrived daily by email, taking hours to download, clean, and merge by hand.",
+                    "<strong>No Paid ETL Budget:</strong> Needed reliable daily automation and data checks without buying third-party ETL software."
                 ],
                 solutions: [
-                    "<strong>Automated Email Routing:</strong> Configured Outlook mail rules to automatically detect and route incoming 'SalesRecords' attachments into structured Google Drive directories.",
-                    "<strong>Python + GCP Drive API Ingestion:</strong> Built a Python (Pandas) ETL script authenticated via Google Cloud Platform (GCP) Drive API to fetch, standardize schemas, handle missing values, and merge daily workbooks.",
-                    "<strong>Direct Power BI Integration:</strong> Embedded the Python data transformation step directly inside Power BI's refresh workflow, feeding live Month-over-Month (MoM) and Year-over-Year (YoY) revenue dashboards."
+                    "<strong>Automated Email Routing:</strong> Set up Outlook rules to detect incoming 'SalesRecords' attachments and move them into organized Google Drive folders.",
+                    "<strong>Python + GCP Drive API Script:</strong> Wrote a Python (Pandas) script connected to Google Drive API to fetch files, align column names, handle missing values, and merge daily sheets.",
+                    "<strong>Direct Power BI Refresh:</strong> Added the Python step directly into Power BI refresh to power live Month-over-Month (MoM) and Year-over-Year (YoY) revenue reports."
                 ],
                 guardrails: [
-                    "<strong>Schema Validation:</strong> Automatically validates column headers and date formats across all 25+ workbooks prior to appending.",
-                    "<strong>Duplicate Prevention:</strong> Deduplicates overlapping daily records during incremental consolidation."
+                    "<strong>Schema Checks:</strong> Verifies column headers and date formats across all 25+ workbooks before combining.",
+                    "<strong>Duplicate Control:</strong> Removes overlapping daily records during incremental updates."
                 ],
                 techStack: ["Python", "Pandas", "Google Cloud Platform (GCP) Drive API", "Power BI", "DAX Time Intelligence", "Outlook Automation"]
             },
             "row-compliance-embedded": {
-                category: "Enterprise SAP & Power BI Embedded",
-                title: "Quality Asset Management & Regulatory Compliance Suite",
-                subtitle: "3-page embedded analytics platform inside a custom SAP application safeguarding city gas pipeline operations from regulatory halts.",
-                overview: "Architected a multi-page Power BI Embedded solution integrated directly into a custom SAP portal for city gas distribution infrastructure, giving operations and compliance leaders real-time visibility across multiple Geographical Areas (GAs).",
+                category: "SAP & Power BI Embedded",
+                title: "Quality Asset Management & RoW Compliance",
+                subtitle: "A 3-page embedded analytics suite inside a custom SAP app helping city gas pipeline teams stay compliant.",
+                overview: "Built a 3-page Power BI Embedded solution inside a custom SAP portal for city gas pipeline operations, giving compliance and operations managers clear visibility across multiple Geographical Areas (GAs).",
                 metrics: [
                     { label: "Alert Windows", value: "7-Day & 15-Day RoW" },
-                    { label: "Licensing Model", value: "App Owns Data" },
-                    { label: "Model Optimization", value: "~35% Smaller Size" },
-                    { label: "Coverage", value: "Multi-GA Operations" }
+                    { label: "Licensing", value: "App Owns Data" },
+                    { label: "Model Size", value: "~35% Smaller" },
+                    { label: "Scope", value: "Multi-GA Coverage" }
                 ],
                 problems: [
-                    "<strong>Regulatory Expiry Risks:</strong> Lapsed Right-of-Way (RoW) permissions and missing pre/post-laying videography risked heavy statutory penalties and project halts.",
-                    "<strong>High Per-User BI Licensing Costs:</strong> Field engineers and regional managers needed embedded analytics inside SAP without individual Power BI Pro licenses."
+                    "<strong>Compliance Risk:</strong> Expired Right-of-Way (RoW) permissions and missing pre/post-laying videography could trigger penalties or project delays.",
+                    "<strong>License Overhead:</strong> Field engineers and regional managers needed dashboards inside SAP without individual Power BI Pro licenses."
                 ],
                 solutions: [
-                    "<strong>Proactive Compliance Alerting:</strong> Engineered dynamic DAX measures highlighting 7-day and 15-day RoW permission expiry windows, permitted vs. laid pipeline length, and authority-wise overdue exceptions.",
-                    "<strong>App-Owns-Data Embedding:</strong> Configured Azure App Registration and Service Principal authentication to embed interactive reports seamlessly inside SAP.",
-                    "<strong>Hierarchical RLS & VertiPaq Tuning:</strong> Implemented dynamic Row-Level Security across Geographical Areas and reduced semantic model size by ~35% using DAX Studio."
+                    "<strong>Proactive Expiry Alerts:</strong> Built DAX measures flagging 7-day and 15-day RoW expiry windows, permitted vs. laid pipeline length, and overdue authority items.",
+                    "<strong>App-Owns-Data Embedding:</strong> Configured Azure App Registration and Service Principal authentication to embed reports cleanly inside SAP.",
+                    "<strong>RLS & Performance Tuning:</strong> Added hierarchical Row-Level Security by Geographical Area and cut model size by ~35% using DAX Studio."
                 ],
                 techStack: ["Power BI Embedded", "Azure App Registration", "Service Principal", "SAP CDS Views", "DAX Studio", "Dynamic RLS"]
             }
@@ -555,59 +714,48 @@
 
         const SECTOR_FALLBACKS = {
             "purchase-dashboard": {
-                category: "Oil & Gas Enterprise Suite",
-                title: "1. Purchase & Procurement Spend Dashboard",
-                subtitle: "End-to-end CAPEX vs. OPEX procurement tracking sourced from SAP CDS Views and OData feeds.",
-                overview: "Replaced fragmented manual Excel consolidation with an automated Procurement & Spend dashboard giving finance and supply chain teams line-item visibility into Purchase Orders, vendor fulfillment rates, and SLA variances.",
+                category: "Oil & Gas Solutions",
+                title: "1. Purchase Dashboard",
+                subtitle: "CAPEX vs. OPEX procurement tracking built on SAP CDS Views and OData feeds.",
+                overview: "Replaced manual Excel consolidation with an automated Purchase dashboard giving finance and procurement teams clear line-item tracking across Purchase Orders, vendor delivery rates, and SLA delays.",
                 metrics: [
                     { label: "Reporting Effort", value: "~70% Cut" },
                     { label: "Data Source", value: "SAP CDS & OData" },
                     { label: "Theme UX", value: "Dark / Light Switch" }
                 ],
                 solutions: [
-                    "Tracks PO lifecycle stages, pending deliveries, and CAPEX vs. OPEX budget utilization.",
-                    "Features custom HTML/SVG heatmaps, dynamic Dark/Light theme switching, and drill-through vendor scorecards."
+                    "Tracks PO lifecycle stages, pending deliveries, and CAPEX vs. OPEX spend.",
+                    "Includes custom HTML/SVG heatmaps, Dark/Light theme switching, and vendor scorecards."
                 ],
                 techStack: ["Power BI", "SAP CDS Views", "SAP OData", "DAX", "HTML/SVG Visuals"]
             },
             "inventory-dashboard": {
-                category: "Oil & Gas Enterprise Suite",
-                title: "2. Inventory & Material Aging Management",
-                subtitle: "Multi-plant stock valuation, turnover ratios, and slow-moving inventory diagnostics.",
-                overview: "Monitors real-time warehouse stock levels, material aging buckets, and inventory turnover across plants to prevent stockouts and reduce working capital lock-up.",
+                category: "Oil & Gas Solutions",
+                title: "2. Inventory Management",
+                subtitle: "Multi-plant stock valuation, turnover ratios, and slow-moving material tracking.",
+                overview: "Tracks warehouse stock levels, material aging buckets, and stock turnover across plants to prevent shortages and reduce tied-up capital.",
                 solutions: [
-                    "Dynamic aging buckets (0–30, 31–90, 90–180, 180+ days) calculated in DAX.",
-                    "Plant-level and material-group drill-downs secured with hierarchical RLS."
+                    "Dynamic aging buckets (0–30, 31–90, 90–180, 180+ days) built in DAX.",
+                    "Plant and material-group drill-downs secured with hierarchical RLS."
                 ],
                 techStack: ["Power BI", "SAP MM", "Star Schema", "DAX"]
             },
-            "crm-dashboard": {
-                category: "Oil & Gas Enterprise Suite",
-                title: "3. CRM & Customer Feedback Analytics",
-                subtitle: "Grievance resolution lifecycle, SLA adherence, and CSAT trend monitoring.",
-                overview: "Tracks customer support tickets, first-contact resolution rates, and satisfaction scores across service zones.",
-                solutions: [
-                    "Monitors open vs. closed ticket backlogs and SLA breach alerts.",
-                    "Identifies recurring service bottlenecks by region and category."
-                ],
-                techStack: ["Power BI", "CSAT Analytics", "DAX Time Intelligence"]
-            },
             "incident-dashboard": {
-                category: "Oil & Gas Enterprise Suite",
-                title: "4. HSE & Operational Incident Management",
-                subtitle: "Health, Safety, and Environment (HSE) risk tracking and root-cause mitigation.",
-                overview: "Provides safety leadership with real-time visibility into field incidents, near-misses, root-cause classifications, and corrective action closure rates.",
+                category: "Oil & Gas Solutions",
+                title: "3. Incident Management",
+                subtitle: "Health, Safety, and Environment (HSE) incident tracking and root-cause analysis.",
+                overview: "Gives safety teams real-time visibility into field incidents, near-misses, root causes, and corrective action closure rates.",
                 solutions: [
                     "Tracks Lost Time Injury Frequency Rates (LTIFR) and hazard closure SLAs.",
-                    "Enables geographic and contractor-level safety audits."
+                    "Supports region-wise and contractor-level safety reviews."
                 ],
                 techStack: ["Power BI", "HSE KPIs", "Dynamic RLS"]
             },
             "qam-dashboard": {
-                category: "Oil & Gas Enterprise Suite",
-                title: "5. Quality Assurance Management (QAM)",
-                subtitle: "Inspection lot outcomes, RoW compliance alerts, and pipeline laying quality audits.",
-                overview: "Evaluates material inspection lots, defect rejection logs, pre/post-laying videography compliance, and Right-of-Way permission expiries.",
+                category: "Oil & Gas Solutions",
+                title: "4. Quality Assurance (QAM)",
+                subtitle: "Inspection lot tracking, RoW compliance alerts, and pipeline quality audits.",
+                overview: "Monitors material inspection lots, defect rejection logs, pre/post-laying videography compliance, and Right-of-Way permission expiries.",
                 solutions: [
                     "7-day and 15-day RoW expiry tracking across Geographical Areas.",
                     "Embedded directly inside SAP for field quality engineers."
@@ -615,10 +763,10 @@
                 techStack: ["Power BI Embedded", "SAP QM", "Azure Service Principal", "DAX"]
             },
             "tipm-dashboard": {
-                category: "Oil & Gas Enterprise Suite",
-                title: "6. Technical Inspection & Plant Maintenance (TIPM)",
-                subtitle: "Asset reliability tracking featuring OEE, MTBF, and MTTR metrics.",
-                overview: "Monitors critical plant equipment health, preventive maintenance schedules, and breakdown recovery times.",
+                category: "Internal Product Dashboard",
+                title: "1. Technical Inspection & Plant Maintenance (AIPM)",
+                subtitle: "Internal product dashboard for equipment health, OEE, MTBF, and MTTR tracking.",
+                overview: "Built as an internal product dashboard to monitor plant equipment health, scheduled maintenance, and breakdown recovery times.",
                 solutions: [
                     "Calculates Mean Time Between Failures (MTBF) and Mean Time To Repair (MTTR) dynamically.",
                     "Highlights overdue technical inspections across operational units."
@@ -626,74 +774,74 @@
                 techStack: ["Power BI", "SAP PM", "OEE / MTBF / MTTR", "DAX"]
             },
             "rrm-dashboard": {
-                category: "Oil & Gas Enterprise Suite",
-                title: "7. Billing & Revenue Recognition (RRM)",
-                subtitle: "Enterprise billing cycles, accounts receivable aging, and DSO financial visibility.",
-                overview: "Delivers executive transparency into billed vs. unbilled revenue, collection efficiency, and Days Sales Outstanding (DSO).",
+                category: "Internal Product Dashboard",
+                title: "2. Billing & Revenue (RRM)",
+                subtitle: "Internal product dashboard for billing cycles, pending receivables, and DSO.",
+                overview: "Built as an internal product dashboard providing clear visibility into billed vs. unbilled revenue, collections, and Days Sales Outstanding (DSO).",
                 solutions: [
-                    "Tracks customer-wise outstanding receivables and overdue payment buckets.",
+                    "Tracks customer-wise pending receivables and overdue payment buckets.",
                     "Supports YoY and MoM revenue variance analysis."
                 ],
                 techStack: ["Power BI", "SAP SD/FI", "DSO Tracking", "DAX"]
             },
             "mdg-dashboard": {
-                category: "Oil & Gas Enterprise Suite",
-                title: "8. Master Data Governance (MDG)",
-                subtitle: "Data quality auditing and master record approval workflow analytics.",
-                overview: "Monitors material and vendor master record creation lifecycles, duplicate checks, and workflow approval bottlenecks.",
+                category: "Internal Product Dashboard",
+                title: "3. Master Data Governance (MDG)",
+                subtitle: "Internal product dashboard for data quality checks and approval workflows.",
+                overview: "Built as an internal product dashboard to monitor material and vendor master record workflows, duplicate checks, and approval bottlenecks.",
                 solutions: [
-                    "Pinpoints approval stage delays and completeness scores across master data domains.",
-                    "Improves downstream ERP reporting accuracy."
+                    "Highlights approval stage delays and completeness scores across master data domains.",
+                    "Helps improve downstream ERP reporting accuracy."
                 ],
                 techStack: ["Power BI", "SAP MDG", "Data Quality KPIs"]
             },
             "it-dashboard": {
-                category: "Oil & Gas Enterprise Suite",
-                title: "9. Enterprise IT & Application Telemetry",
-                subtitle: "Application adoption, crash log diagnostics, and user session analytics.",
-                overview: "Tracks internal enterprise app usage, active user cohorts, error rates, and performance bottlenecks.",
+                category: "Internal Product Dashboard",
+                title: "4. IT Analytics",
+                subtitle: "Internal product dashboard for application adoption, crash logs, and user sessions.",
+                overview: "Built as an internal product dashboard to track app usage, active user cohorts, error rates, and performance bottlenecks.",
                 solutions: [
-                    "Monitors daily/monthly active users and module-level adoption trends.",
+                    "Monitors daily and monthly active users along with module-level adoption.",
                     "Highlights crash spikes by device and app version."
                 ],
                 techStack: ["Power BI", "Telemetry Logs", "REST APIs", "DAX"]
             },
             "vim-dashboard": {
-                category: "Oil & Gas Enterprise Suite",
-                title: "10. Supplier Portal & Vendor Invoice Management (VIM)",
-                subtitle: "End-to-end vendor invoice processing, exception tracking, and payment clearance.",
-                overview: "Streamlines accounts payable visibility by tracking invoice touchless processing rates, blocked invoices, and vendor payment turnaround.",
+                category: "Internal Product Dashboard",
+                title: "5. Supplier Portal – VIM",
+                subtitle: "Internal product dashboard for vendor invoice processing and payment clearance.",
+                overview: "Built as an internal product dashboard to track invoice processing rates, blocked invoices, and vendor payment turnaround times.",
                 solutions: [
-                    "Identifies top reasons for invoice blocks (price/quantity variances).",
-                    "Accelerates vendor query resolution and payment predictability."
+                    "Identifies common reasons for blocked invoices (price or quantity mismatches).",
+                    "Helps speed up vendor query resolution and payment tracking."
                 ],
                 techStack: ["Power BI", "OpenText VIM", "SAP MM/FI", "DAX"]
             },
             "aviation-medical": {
-                category: "Aviation & Airline Safety Systems",
-                title: "Flight Emergency & In-Flight Medical Triage Analytics",
-                subtitle: "Operational medical incident monitoring built for 3+ domestic and international airline carriers.",
-                overview: "Tracks in-flight medical emergencies, passenger health trends, onboard medical kit utilization, and flight diversion decisions across global routes.",
+                category: "Aviation & Airline Safety",
+                title: "Flight Emergency & Medical Triage",
+                subtitle: "In-flight medical incident reporting built for 3+ domestic and international airlines.",
+                overview: "Tracks in-flight medical emergencies, passenger health trends, onboard medical kit usage, and flight diversion decisions across routes.",
                 solutions: [
-                    "Analyzes medical event frequencies by route duration, aircraft type, and symptom category.",
-                    "Accelerates aviation safety and regulatory compliance reviews with multi-tenant RLS."
+                    "Analyzes medical event trends by route length, aircraft type, and symptom category.",
+                    "Supports aviation safety and regulatory reviews with multi-tenant RLS."
                 ],
                 techStack: ["Power BI", "Dynamic RLS", "Time Intelligence", "DAX"]
             },
             "aviation-crew": {
-                category: "Aviation & Airline Safety Systems",
-                title: "Crew Safety & Regulatory Audit Protocols",
-                subtitle: "Real-time safety compliance, crew hazard reporting, and audit readiness portal.",
-                overview: "Monitors crew safety reports, corrective action closures, and aviation authority compliance checklists.",
+                category: "Aviation & Airline Safety",
+                title: "Crew Safety & Incident Protocols",
+                subtitle: "Safety compliance, crew hazard reporting, and audit readiness portal.",
+                overview: "Tracks crew safety reports, corrective action closures, and aviation authority compliance checklists.",
                 solutions: [
-                    "Tracks safety audit scores and open hazard mitigations across flight operations.",
-                    "Provides executive drill-downs from fleet level to individual incident reports."
+                    "Monitors safety audit scores and open hazard closures across flight operations.",
+                    "Provides drill-downs from fleet overview to individual incident records."
                 ],
                 techStack: ["Power BI", "Safety Audits", "Compliance KPIs", "DAX"]
             }
         };
 
-        // 3. Modal Logic + Click-to-Play YouTube Thumbnail Wrapper
+        // 8. Modal Logic + Click-to-Play YouTube Preview
         const modal = document.getElementById('project-modal');
         const modalBody = document.getElementById('modal-body');
         const modalCategory = document.getElementById('modal-category');
@@ -770,7 +918,7 @@
             if (data.problems && data.problems.length) {
                 problemsHTML = `
                     <div class="modal-section">
-                        <h4><i class="fas fa-exclamation-circle"></i> The Problem Statement</h4>
+                        <h4><i class="fas fa-exclamation-circle"></i> The Problem</h4>
                         <ul class="modal-list">
                             ${data.problems.map(item => `<li>${item}</li>`).join('')}
                         </ul>
@@ -782,7 +930,7 @@
             if (data.solutions && data.solutions.length) {
                 solutionsHTML = `
                     <div class="modal-section">
-                        <h4><i class="fas fa-lightbulb"></i> Engineering Solution & Workflow</h4>
+                        <h4><i class="fas fa-lightbulb"></i> Solution & Workflow</h4>
                         <ul class="modal-list">
                             ${data.solutions.map(item => `<li>${item}</li>`).join('')}
                         </ul>
@@ -794,7 +942,7 @@
             if (data.architectureDiagram) {
                 archHTML = `
                     <div class="modal-section">
-                        <h4><i class="fas fa-sitemap"></i> End-to-End System Architecture</h4>
+                        <h4><i class="fas fa-sitemap"></i> System Architecture</h4>
                         <pre class="arch-diagram">${data.architectureDiagram}</pre>
                     </div>
                 `;
@@ -804,7 +952,7 @@
             if (data.guardrails && data.guardrails.length) {
                 guardrailsHTML = `
                     <div class="modal-section">
-                        <h4><i class="fas fa-shield-alt"></i> Core Business Logic & Guardrails</h4>
+                        <h4><i class="fas fa-shield-alt"></i> Key Guardrails</h4>
                         <ul class="modal-list">
                             ${data.guardrails.map(item => `<li>${item}</li>`).join('')}
                         </ul>
@@ -816,7 +964,7 @@
             if (data.useCases && data.useCases.length) {
                 useCasesHTML = `
                     <div class="modal-section">
-                        <h4><i class="fas fa-tasks"></i> Key Business Use Cases</h4>
+                        <h4><i class="fas fa-tasks"></i> Key Use Cases</h4>
                         <div class="usecase-grid">
                             ${data.useCases.map(uc => `
                                 <div class="usecase-card">
@@ -835,7 +983,7 @@
                 ${metricsHTML}
                 ${videoHTML}
                 <div class="modal-section">
-                    <h4><i class="fas fa-file-alt"></i> Executive Overview</h4>
+                    <h4><i class="fas fa-file-alt"></i> Overview</h4>
                     <p class="modal-overview-text">${data.overview}</p>
                 </div>
                 ${problemsHTML}
@@ -844,7 +992,7 @@
                 ${guardrailsHTML}
                 ${useCasesHTML}
                 <div class="modal-section">
-                    <h4><i class="fas fa-layer-group"></i> Tools & Technology Stack</h4>
+                    <h4><i class="fas fa-layer-group"></i> Tools & Tech Stack</h4>
                     <div class="tech-stack">
                         ${data.techStack.map(t => `<span>${t}</span>`).join('')}
                     </div>
@@ -862,7 +1010,7 @@
             modal.classList.remove('active');
             modal.setAttribute('aria-hidden', 'true');
             document.body.style.overflow = '';
-            modalBody.innerHTML = ''; // Stops video playback immediately on close
+            modalBody.innerHTML = '';
         }
 
         document.querySelectorAll('[data-project-id]').forEach(card => {
@@ -883,11 +1031,13 @@
             if (e.key === 'Escape' && modal.classList.contains('active')) closeProjectModal();
         });
 
-        // 4. Interactive Neural Canvas
+        // 9. Interactive Mouse-Reactive Blue & Purple Neural Canvas + Click Pulse Waves
         const canvas = document.getElementById('neural-canvas');
         const ctx = canvas.getContext('2d');
         let particlesArray = [];
-        const numParticles = 55;
+        let ripples = [];
+        const mouse = { x: null, y: null, radius: 165 };
+        const numParticles = window.innerWidth < 768 ? 32 : 60;
 
         function resizeCanvas() {
             canvas.width = window.innerWidth;
@@ -896,25 +1046,60 @@
         window.addEventListener('resize', resizeCanvas);
         resizeCanvas();
 
+        window.addEventListener('mousemove', (e) => {
+            mouse.x = e.clientX;
+            mouse.y = e.clientY;
+        });
+        window.addEventListener('mouseout', () => {
+            mouse.x = null;
+            mouse.y = null;
+        });
+        window.addEventListener('click', (e) => {
+            if (prefersReducedMotion || modal.classList.contains('active')) return;
+            ripples.push({ x: e.clientX, y: e.clientY, radius: 4, maxRadius: 110, alpha: 0.45 });
+        });
+
         class Particle {
             constructor() {
                 this.x = Math.random() * canvas.width;
                 this.y = Math.random() * canvas.height;
-                this.vx = (Math.random() - 0.5) * 0.4;
-                this.vy = (Math.random() - 0.5) * 0.4;
-                this.radius = Math.random() * 1.5 + 0.8;
+                this.vx = (Math.random() - 0.5) * 0.45;
+                this.vy = (Math.random() - 0.5) * 0.45;
+                this.baseRadius = Math.random() * 1.6 + 0.9;
+                this.radius = this.baseRadius;
+                this.isBlue = Math.random() > 0.5;
             }
             update() {
                 this.x += this.vx;
                 this.y += this.vy;
+
                 if (this.x < 0 || this.x > canvas.width) this.vx = -this.vx;
                 if (this.y < 0 || this.y > canvas.height) this.vy = -this.vy;
+
+                // Gentle attraction/glow near cursor
+                if (mouse.x !== null && mouse.y !== null) {
+                    const dx = mouse.x - this.x;
+                    const dy = mouse.y - this.y;
+                    const dist = Math.sqrt(dx * dx + dy * dy);
+                    if (dist < mouse.radius && dist > 25) {
+                        this.x += (dx / dist) * 0.45;
+                        this.y += (dy / dist) * 0.45;
+                        this.radius = this.baseRadius + (1 - dist / mouse.radius) * 1.4;
+                    } else {
+                        this.radius = this.baseRadius;
+                    }
+                } else {
+                    this.radius = this.baseRadius;
+                }
             }
-            draw() {
+            draw(isDark) {
                 ctx.beginPath();
                 ctx.arc(this.x, this.y, this.radius, 0, Math.PI * 2);
-                const isLight = document.body.classList.contains('light-mode');
-                ctx.fillStyle = isLight ? 'rgba(37, 99, 235, 0.35)' : 'rgba(96, 165, 250, 0.45)';
+                if (this.isBlue) {
+                    ctx.fillStyle = isDark ? 'rgba(56, 189, 248, 0.58)' : 'rgba(14, 165, 233, 0.44)';
+                } else {
+                    ctx.fillStyle = isDark ? 'rgba(167, 139, 250, 0.58)' : 'rgba(124, 58, 237, 0.4)';
+                }
                 ctx.fill();
             }
         }
@@ -929,28 +1114,65 @@
 
         function animateParticles() {
             ctx.clearRect(0, 0, canvas.width, canvas.height);
-            const isLight = document.body.classList.contains('light-mode');
-            
-            for (let i = 0; i < particlesArray.length; i++) {
-                particlesArray[i].update();
-                particlesArray[i].draw();
+            const isDark = document.body.classList.contains('dark-mode');
+            const rgb = isDark ? '56, 189, 248' : '14, 165, 233';
+            const purpleRgb = isDark ? '167, 139, 250' : '124, 58, 237';
 
+            // Draw click ripples
+            for (let r = ripples.length - 1; r >= 0; r--) {
+                const rip = ripples[r];
+                rip.radius += 2.6;
+                rip.alpha *= 0.94;
+                ctx.beginPath();
+                ctx.arc(rip.x, rip.y, rip.radius, 0, Math.PI * 2);
+                ctx.strokeStyle = `rgba(${rgb}, ${rip.alpha})`;
+                ctx.lineWidth = 1.4;
+                ctx.stroke();
+                if (rip.radius >= rip.maxRadius || rip.alpha < 0.02) {
+                    ripples.splice(r, 1);
+                }
+            }
+
+            for (let i = 0; i < particlesArray.length; i++) {
+                const p1 = particlesArray[i];
+                if (!prefersReducedMotion) p1.update();
+                p1.draw(isDark);
+
+                // Connect particles to each other
                 for (let j = i + 1; j < particlesArray.length; j++) {
-                    const dx = particlesArray[i].x - particlesArray[j].x;
-                    const dy = particlesArray[i].y - particlesArray[j].y;
+                    const p2 = particlesArray[j];
+                    const dx = p1.x - p2.x;
+                    const dy = p1.y - p2.y;
                     const distance = Math.sqrt(dx * dx + dy * dy);
 
-                    if (distance < 130) {
+                    if (distance < 135) {
                         ctx.beginPath();
-                        ctx.moveTo(particlesArray[i].x, particlesArray[i].y);
-                        ctx.lineTo(particlesArray[j].x, particlesArray[j].y);
-                        const alpha = (1 - (distance / 130)) * (isLight ? 0.12 : 0.18);
-                        ctx.strokeStyle = isLight ? `rgba(37, 99, 235, ${alpha})` : `rgba(96, 165, 250, ${alpha})`;
-                        ctx.lineWidth = 0.8;
+                        ctx.moveTo(p1.x, p1.y);
+                        ctx.lineTo(p2.x, p2.y);
+                        const alpha = (1 - distance / 135) * (isDark ? 0.2 : 0.16);
+                        ctx.strokeStyle = `rgba(${rgb}, ${alpha})`;
+                        ctx.lineWidth = 0.85;
+                        ctx.stroke();
+                    }
+                }
+
+                // Connect particles to cursor
+                if (mouse.x !== null && mouse.y !== null) {
+                    const mdx = p1.x - mouse.x;
+                    const mdy = p1.y - mouse.y;
+                    const mDist = Math.sqrt(mdx * mdx + mdy * mdy);
+                    if (mDist < mouse.radius) {
+                        ctx.beginPath();
+                        ctx.moveTo(p1.x, p1.y);
+                        ctx.lineTo(mouse.x, mouse.y);
+                        const mAlpha = (1 - mDist / mouse.radius) * (isDark ? 0.35 : 0.28);
+                        ctx.strokeStyle = `rgba(${purpleRgb}, ${mAlpha})`;
+                        ctx.lineWidth = 1;
                         ctx.stroke();
                     }
                 }
             }
+
             requestAnimationFrame(animateParticles);
         }
         animateParticles();
